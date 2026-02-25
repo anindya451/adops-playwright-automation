@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Playwright specific
+auth.json
+.env
+
+# Other temporary files
+*.log
